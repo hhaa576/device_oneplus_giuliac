@@ -396,8 +396,6 @@
          -->
     <bool name="config_fillMainBuiltInDisplayCutout">true</bool>
 
-<<<<<<< HEAD
-=======
     <!-- The stable device width and height in pixels. If these aren't set to a positive number
          then the device will use the width and height of the default display the first time it's
          booted.  -->
@@ -409,5 +407,4 @@
     
     <!-- Whether the device supports Smart Pixels -->
     <bool name="config_supportSmartPixels">true</bool>
->>>>>>> 352db52 (giuliac: Lunaris-ify!)
 </resources>
